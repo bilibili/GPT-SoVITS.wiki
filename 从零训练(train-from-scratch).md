@@ -36,7 +36,7 @@ Difference between webui fine tune training codes and base model training codes
 
 （2）效果上除了1外就没有区别了。代码区别就是webui的写法是环境变量+参数，这个打印下+对着webui代码看看可以很容易得到train-cli的代码
 
-（2）No other diffeneces which influences the results. Train-cli codes can easily reproduced by reading webui-fine-tuning codes (environment variables and sys arguments)
+（2）No other diffenece which influences the results. Train-cli codes can easily be reproduced by reading webui-fine-tuning codes (environment variables and sys arguments)
 
 4、训练集的质量要求
 
