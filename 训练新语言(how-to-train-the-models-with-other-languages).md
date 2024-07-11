@@ -19,3 +19,5 @@ https://github.com/RVC-Boss/GPT-SoVITS/blob/main/GPT_SoVITS/text/cleaner.py#L3
 https://github.com/RVC-Boss/GPT-SoVITS/blob/main/GPT_SoVITS/text/cleaner.py#L22
 
 3、如果基于现有底模微调新语言，训练数据量可以酌情降低一点用底模其他数据带；但要注意由于symbols数量变了加载模型text embedding会丢，不过现在的代码也是支持的，你也可以微操底模的权重给他shape加上去。
+
+参考：https://huggingface.co/AkitoP/GPT-SoVITS-JA-ProsodyControl_model/blob/main/insert_symbol.ipynb
