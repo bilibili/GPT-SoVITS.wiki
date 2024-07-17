@@ -6,7 +6,7 @@
 
 2、text cleaner codes with new languages are needed
 
-（1）https://github.com/RVC-Boss/GPT-SoVITS/blob/main/GPT_SoVITS/text/symbols.py需要加上新语言的音素符号
+（1）https://github.com/RVC-Boss/GPT-SoVITS/blob/main/GPT_SoVITS/text/symbols.py 需要加上新语言的音素符号
 
 You need add the symbols the new languages use here.
 
