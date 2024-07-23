@@ -34,7 +34,7 @@ Difference between webui fine tune training codes and base model training codes
 
 （1）webui fine tune training decreases the leanring rate of text embedding module, while base model training not
 
-（2）webui微调冻结了SoVITS中的VQ编码器，训练底模是不冻结的的，具体在configs/s2.json中的freeze_quantizer。
+（2）webui微调冻结了SoVITS中的VQ编码器，训练底模是不冻结的，具体在configs/s2.json中的freeze_quantizer。
 
 （2）webui fine tune training freezes the VQ encoder while base model training not. You can modify it in the configs/s2.json (freeze_quantizer)
 
