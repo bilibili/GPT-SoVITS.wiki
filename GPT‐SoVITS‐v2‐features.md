@@ -12,9 +12,9 @@
 | v2  | Chinese, Japanese, English, Korean, Cantonese   | 2.5k hours  | vq encoder 2k hours, while the other params 5k hours  | doubled  | unchanged  | Enhanced performance for Chinese, Japanese, and English  | Added speed control, reference-free mode, timbre mixing, better mixed-language slices  |
 
 
-2----v2模型新特点（欢迎贡献show case）
+2----v2模型新特点
 
-v2 Model New Features (Contributions to showcase are welcome)
+v2 Model New Features
 
 （1）SoVITS：对低音质参考音频（尤其是来源于网络的高频严重缺失、听着很闷的音频）合成出来音质更好
 
