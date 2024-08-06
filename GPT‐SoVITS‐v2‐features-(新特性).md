@@ -4,12 +4,12 @@
 |       | 语种支持（可互相跨语种合成） | GPT训练集时长 | SoVITS训练集时长 | 推理速度 | 参数量 | 文本前端 | 功能 |
 |-------|---------|---------|---------|---------|---------|---------|---------|
 | v1(1月发布)  | 中日英   | 2k小时   | 2k小时   | baseline   | 200M   | baseline   | baseline   |
-| v2  | 中日英韩粤   | 2.5k小时  | vq encoder2k小时，剩余5k小时  | 翻倍  | 不变  | 中日英逻辑均有增强  | 新增语速调节，无参考文本模式，音色混合，更好的混合语种切分  |
+| v2  | 中日英韩粤   | 2.5k小时  | vq encoder2k小时，剩余5k小时  | 翻倍  | 不变  | 中日英逻辑均有增强  | 新增语速调节，无参考文本模式，更好的混合语种切分  |
 
 |       | Language Support (Cross-language synthesis) | GPT Training Dataset Duration | SoVITS Training Dataset Duration | Inference Speed | Number of Parameters | Text Frontend | Features |
 |-------|---------|---------|---------|---------|---------|---------|---------|
 | v1 (Released in January)  | Chinese, Japanese, English   | 2k hours   | 2k hours   | baseline   | 200M   | baseline   | baseline   |
-| v2  | Chinese, Japanese, English, Korean, Cantonese   | 2.5k hours  | vq encoder 2k hours, while the other params 5k hours  | doubled  | unchanged  | Enhanced performance for Chinese, Japanese, and English  | Added speed control, reference-free mode, timbre mixing, better mixed-language slices  |
+| v2  | Chinese, Japanese, English, Korean, Cantonese   | 2.5k hours  | vq encoder 2k hours, while the other params 5k hours  | doubled  | unchanged  | Enhanced performance for Chinese, Japanese, and English  | Added speed control, reference-free mode, better mixed-language slices  |
 
 
 2----v2模型新特点 (v2 Model New Features)
