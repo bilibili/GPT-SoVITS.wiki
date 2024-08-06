@@ -1,5 +1,5 @@
 
-1----v1v2情况对比（v2 compared with v1）
+1----v1v2情况对比 (v2 compared with v1)
 
 |       | 语种支持（可互相跨语种合成） | GPT训练集时长 | SoVITS训练集时长 | 推理速度 | 参数量 | 文本前端 | 功能 |
 |-------|---------|---------|---------|---------|---------|---------|---------|
@@ -12,9 +12,7 @@
 | v2  | Chinese, Japanese, English, Korean, Cantonese   | 2.5k hours  | vq encoder 2k hours, while the other params 5k hours  | doubled  | unchanged  | Enhanced performance for Chinese, Japanese, and English  | Added speed control, reference-free mode, timbre mixing, better mixed-language slices  |
 
 
-2----v2模型新特点
-
-v2 Model New Features
+2----v2模型新特点 (v2 Model New Features)
 
 （1）SoVITS：对低音质参考音频（尤其是来源于网络的高频严重缺失、听着很闷的音频）合成出来音质更好
 
