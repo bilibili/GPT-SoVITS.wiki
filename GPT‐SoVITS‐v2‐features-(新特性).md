@@ -1,5 +1,5 @@
 
-1----v1v2情况对比 (v2 compared with v1)
+1-v1v2情况对比 (v2 compared with v1)
 
 |       | 语种支持（可互相跨语种合成） | GPT训练集时长 | SoVITS训练集时长 | 推理速度 | 参数量 | 文本前端 | 功能 |
 |-------|---------|---------|---------|---------|---------|---------|---------|
@@ -12,7 +12,7 @@
 | v2  | Chinese, Japanese, English, Korean, Cantonese   | 2.5k hours  | vq encoder 2k hours, while the other params 5k hours  | doubled  | unchanged  | Enhanced performance for Chinese, Japanese, and English  | Added speed control, reference-free mode, better mixed-language slices  |
 
 
-2----v2模型新特点 (v2 Model New Features)
+2-v2模型新特点 (v2 Model New Features)
 
 （1）SoVITS：对低音质参考音频（尤其是来源于网络的高频严重缺失、听着很闷的音频）合成出来音质更好
 
@@ -29,4 +29,28 @@ Added Two Languages: Now supports cross-language synthesis among five languages 
 （4）更好的文本前端：持续迭代更新。v2中英文加入了多音字优化。
 
 Improved Text Frontend: Continuously updated. For v2, Chinese and English have been optimized for polyphonic characters.
+
+3-如何使用v2
+
+（1）可以直接下载7z包，huggingface：uploading。。。
+
+（2）或者从v1环境迁移至v2
+
+or you can use v2 from v1 environment:
+
+1.需要pip安装requirements.txt更新环境
+
+1.pip install -r requirements.txt to update some packages
+
+2.需要克隆github上的最新代码
+
+2.clone the latest codes from github
+
+3.需要从[huggingface](https://huggingface.co/lj1995/GPT-SoVITS/tree/main/gsv-v2final-pretrained) 下载预训练模型文件放到GPT_SoVITS\pretrained_models\gsv-v2final-pretrained下
+
+3.download v2 pretrained models from [huggingface](https://huggingface.co/lj1995/GPT-SoVITS/tree/main/gsv-v2final-pretrained) and put them into GPT_SoVITS\pretrained_models\gsv-v2final-pretrained
+
+中文额外需要下载[G2PWModel_1.1.zip](https://paddlespeech.bj.bcebos.com/Parakeet/released_models/g2p/G2PWModel_1.1.zip)（下载G2PW模型,解压并重命名为G2PWModel,将其放到GPT_SoVITS\text目录下
+
+Chinese v2 additional: [G2PWModel_1.1.zip](https://paddlespeech.bj.bcebos.com/Parakeet/released_models/g2p/G2PWModel_1.1.zip)（Download G2PW models, unzip and rename to G2PWModel, and then place them in GPT_SoVITS\text.
 
