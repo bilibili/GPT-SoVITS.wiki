@@ -32,7 +32,7 @@ Improved Text Frontend: Continuously updated. For v2, Chinese and English have b
 
 3-如何使用v2
 
-（1）可以直接下载7z包，huggingface：uploading。。。
+（1）可以直接下载7z包，[huggingface](https://huggingface.co/lj1995/GPT-SoVITS-windows-package/resolve/main/GPT-SoVITS-v2-240807.7z)
 
 （2）或者从v1环境迁移至v2
 
