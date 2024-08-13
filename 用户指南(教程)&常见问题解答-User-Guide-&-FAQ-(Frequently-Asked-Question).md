@@ -9,3 +9,6 @@ English Version：https://rentry.co/GPT-SoVITS-guide#/
 本项目不会读取.list数据集格式文件里的说话人信息（准备的时候可以随便写），那个只是为了兼容其他项目用的
 
 如果win下使用日文训练集，提取音素的时候如果整合包路径中含中文，会mecab报错
+
+
+pyopenjalk need vs2017 enviroment in win10:https://github.com/RVC-Boss/GPT-SoVITS/issues/613
