@@ -1,4 +1,4 @@
-1-v1v2v3情况对比 (v3 compared with v2v1)
+# 1-v1v2v3情况对比 (v3 compared with v2v1)
 
 |       | 语种支持（可互相跨语种合成） | GPT训练集时长 | SoVITS训练集时长 | 推理速度 | 参数量 | 功能 |
 |-------|---------|---------|---------|---------|---------|---------|
@@ -12,7 +12,7 @@
 | v2  | Chinese, Japanese, English, Korean, Cantonese | about 2.5k hours | vq encoder about 2k hours (frozen from v1)，5k hours in total | doubled | 90M+77M | Added speed control, reference-free mode, better mixed-language slices |
 | v3 | Chinese, Japanese, English, Korean, Cantonese | 约7k小时 | vq encoder about 2k hours (frozen from v1)，7k hours in total | ~v2 | 330M+77M | Significant enhancement in zero-shot similarity; improvements in emotional expression and fine-tuning performance. |
 
-v2对比v3
+## v2对比v3
 
 （1）音色相似度更像，需要更少训练集来逼近本人（不训练直接使用底模的模式下音色相似性提升更大）
 
@@ -26,7 +26,11 @@ The GPT model is more stable, with fewer repetitions and omissions, and it is ea
 
 Compared to v2model, v3model is more faithful to the reference audio. In fine-tuning scenarios, V2 is more influenced by the overall average of the training dataset, with some guidance from the reference audio.
 
-2-SeedTTS ZeroShot TTS eval testset CN
+如果你的训练集质量比较糟糕，也许“更受训练集整体平均影响”的v2vits版本更适合你。
+
+If your training dataset is of poor quality, the V2 (ViTS) version, which is 'more influenced by the overall average of the training dataset,' might be more suitable for you.
+
+# 2-SeedTTS ZeroShot TTS eval testset CN
 
 |                    | WER   | SIM   |
 | ------------------ | ----- | ----- |
@@ -35,13 +39,13 @@ Compared to v2model, v3model is more faithful to the reference audio. In fine-tu
 | v3                 | 0.014 | 0.702 |
 | GT                 | 0.013 | 0.760 |
 
-3-技术变更点 (Technical Updates:)
+# 3-技术变更点 (Technical Updates)
 
 （1）训练集增加至7k小时 (MOS分音质过滤、标点停顿校验)
 
 The training dataset has been expanded to 7,000 hours (with MOS-based audio quality filtering and punctuation pause verification).
 
-只使用7k小时训练集，更大的想象空间留给各位看官们发挥~
+**只使用7k小时优选训练集，更大的想象空间留给各位看官们发挥~**
 
 Only 7,000 hours of training data were used, leaving more room for imagination and creativity for the audience to explore.
 
