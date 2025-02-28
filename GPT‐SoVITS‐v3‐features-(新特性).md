@@ -12,6 +12,20 @@
 | v2  | Chinese, Japanese, English, Korean, Cantonese | about 2.5k hours | vq encoder about 2k hours (frozen from v1)，5k hours in total | doubled | 90M+77M | Added speed control, reference-free mode, better mixed-language slices |
 | v3 | Chinese, Japanese, English, Korean, Cantonese | 约7k小时 | vq encoder about 2k hours (frozen from v1)，7k hours in total | ~v2 | 330M+77M | Significant enhancement in zero-shot similarity; improvements in emotional expression and fine-tuning performance. |
 
+v2对比v3
+
+（1）音色相似度更像，需要更少训练集来逼近本人（不训练直接使用底模的模式下音色相似性提升更大）
+
+The timbre similarity is higher, requiring less training data to approximate the target speaker (the timbre similarity is significantly improved using the base model directly without fine-tuning).
+
+（2）GPT合成更稳定，重复漏字（根据测试集实验指标）更少，也更容易跑出丰富情感
+
+The GPT model is more stable, with fewer repetitions and omissions, and it is easier to generate speech with richer emotional expression.
+
+（3）比v2更忠实于参考音频。微调场景下，v2比v3更受训练集整体平均影响，然后带一些参考音频的引导。
+
+Compared to v2model, v3model is more faithful to the reference audio. In fine-tuning scenarios, V2 is more influenced by the overall average of the training dataset, with some guidance from the reference audio.
+
 2-SeedTTS ZeroShot TTS eval testset CN
 
 |                    | WER   | SIM   |
@@ -26,6 +40,10 @@
 （1）训练集增加至7k小时 (MOS分音质过滤、标点停顿校验)
 
 The training dataset has been expanded to 7,000 hours (with MOS-based audio quality filtering and punctuation pause verification).
+
+只使用7k小时训练集，更大的想象空间留给各位看官们发挥~
+
+Only 7,000 hours of training data were used, leaving more room for imagination and creativity for the audience to explore.
 
 （2）s2结构变更为：shortcut Conditional Flow Matching Diffusion Transformers (shortcut-CFM-DiT)
 
