@@ -32,7 +32,7 @@ If your training dataset is of poor quality, the V2 (ViTS) version, which is 'mo
 
 # 2-SeedTTS ZeroShot TTS eval testset CN
 
-|                    | WER   | SIM   |
+|                    | CER   | SIM   |
 | ------------------ | ----- | ----- |
 | v1                 | 0.025 | 0.526 |
 | v2                 | 0.017 | 0.549 |
