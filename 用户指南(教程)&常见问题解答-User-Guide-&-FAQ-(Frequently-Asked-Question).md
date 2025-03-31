@@ -13,3 +13,5 @@ English Version：https://rentry.co/GPT-SoVITS-guide#/
 pyopenjalk need vs2017 enviroment in win10:https://github.com/RVC-Boss/GPT-SoVITS/issues/613
 
 中文超过512个字（待定）bert提取会报错，该条训练集会被自动跳过；推理亦然，不能文本输入量过多，如果需要请自行切分或者通过回车手动切分
+
+ort推理（中文g2pw和去背景音乐mdxnet）有N卡和CUDA但是不用：https://github.com/RVC-Boss/GPT-SoVITS/issues/492
