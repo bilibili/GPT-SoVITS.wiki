@@ -47,11 +47,11 @@ Version 4 fixes the issue of metallic artifacts in Version 3 caused by non-integ
 
 这是啥：字节豆包团队发的SeedTTS论文工作给的中文测试集benchmark。GT是原始参考音频。
 
-我咋测的：用的https://github.com/BytedanceSpeech/seed-tts-eval这里面官方给的相似度模型和ASR模型跑的
+我咋测的：用的https://github.com/BytedanceSpeech/seed-tts-eval 这里面官方给的相似度模型和ASR模型跑的
 
-这个benchmark有啥用：测合成发音和目标发音的匹配度（WER），和音色相似度。测不了自然性和情感丰富性，那个要人工打分。同时测试集的音色也有局限性。分数仅供参考，如果需要准确的结论请你用自己的实际场景训练集去微调和测试集去测试。论文里的分数、业界的情报和媒体宣传都是浮云，请永远相信，只有你自己的测试结论才是最真实的。
+这个benchmark有啥用：测合成发音和目标发音的匹配度（WER），和音色相似度。测不了自然性、情感丰富性和音质，前2个要人工打分。同时测试集的音色也有局限性。分数仅供参考，如果需要准确的结论请你用自己的实际场景训练集去微调和测试集去测试。论文里的分数、业界的情报和媒体宣传都是浮云，请永远相信，只有你自己的测试结论才是最真实的。
 
-GT指标和"WER"这个英文都是从SeedTTS论文https://arxiv.org/pdf/2406.02430v1的table10里抄的。
+GT指标和"WER"这个英文都是从SeedTTS论文https://arxiv.org/pdf/2406.02430v1 的table10里抄的。
 
 todolist：
 
