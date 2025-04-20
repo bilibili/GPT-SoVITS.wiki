@@ -45,19 +45,32 @@ Version 4 fixes the issue of metallic artifacts in Version 3 caused by non-integ
 | v4                 | 0.013 | 0.735 |
 | GT                 | 0.013 | 0.750 |
 
-这是啥：字节豆包团队发的SeedTTS论文工作给的中文测试集benchmark。GT是原始参考音频。
+这是啥：字节豆包团队发的SeedTTS论文工作给的中文测试集benchmark。
+
+What is this?
+
+This is the Chinese TTS testset benchmark from the SeedTTS paper work released by the ByteDance Seed team. 
 
 我咋测的：用的https://github.com/BytedanceSpeech/seed-tts-eval 这里面官方给的相似度模型和ASR模型跑的
 
+How did I test it?
+
+I used the official similarity model and ASR model provided in https://github.com/BytedanceSpeech/seed-tts-eval to run the evaluation.
+
 这个benchmark有啥用：测合成发音和目标发音的匹配度（WER），和音色相似度。测不了自然性、情感丰富性和音质，前2个要人工打分。同时测试集的音色也有局限性。分数仅供参考，如果需要准确的结论请你用自己的实际场景训练集去微调和测试集去测试。论文里的分数、业界的情报和媒体宣传都是浮云，请永远相信，只有你自己的测试结论才是最真实的。
 
+What’s the purpose of this benchmark?
+
+It measures the pronunciation matching (WER) and timbre similarity between synthesized and target speech. It cannot evaluate naturalness, emotional richness, or audio quality—the first two require human scoring. Additionally, the timbre in the test set has limitations. The scores are for reference only. If you need accurate conclusions, fine-tune using your own training data and test it on your own evaluation set. The scores in the paper, industry insights, and media hype are all just noise—always trust your own test results as the only reliable truth.
+
 GT指标和"WER"这个英文都是从SeedTTS论文https://arxiv.org/pdf/2406.02430v1 的table10里抄的。
+
+The "GT" metric and the term "WER" are taken from Table 10 in the SeedTTS paper: https://arxiv.org/pdf/2406.02430v1.
 
 todolist：
 
 1-结果打包发网盘
 
-2-英文翻译
 
 # 3-技术变更点 (Technical Updates)
 
