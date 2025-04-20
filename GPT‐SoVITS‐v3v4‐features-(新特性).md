@@ -45,11 +45,11 @@ Version 4 fixes the issue of metallic artifacts in Version 3 caused by non-integ
 | v4                 | 0.013 | 0.735 |
 | GT                 | 0.013 | 0.750 |
 
-这是啥：字节豆包团队发的SeedTTS论文工作给的中文测试集benchmark。
+这是啥：字节豆包团队发的SeedTTS论文工作给的中文测试集benchmark。GT指测试集原始说话人的真实说话语音。
 
 What is this?
 
-This is the Chinese TTS testset benchmark from the SeedTTS paper work released by the ByteDance Seed team. 
+This is the Chinese TTS testset benchmark from the SeedTTS paper work released by the ByteDance Seed team. GT refers to the real speech of the original speaker in the test set.
 
 我咋测的：用的https://github.com/BytedanceSpeech/seed-tts-eval 这里面官方给的相似度模型和ASR模型跑的
 
