@@ -41,8 +41,8 @@ Version 4 fixes the issue of metallic artifacts in Version 3 caused by non-integ
 | ------------------ | ----- | ----- |
 | v1                 | 0.025 | 0.526 |
 | v2                 | 0.017 | 0.549 |
-| v3                 | 0.014 | 0.702 |
-| v4                 | 0.013 | 0.735 |
+| v3(8steps)                 | 0.014 | 0.702 |
+| v4(8steps)                 | 0.013 | 0.735 |
 | GT                 | 0.013 | 0.750 |
 
 这是啥：字节豆包团队发的SeedTTS论文工作给的中文测试集benchmark。GT指测试集原始说话人的真实说话语音。
@@ -57,19 +57,21 @@ How did I test it?
 
 I used the official similarity model and ASR model provided in https://github.com/BytedanceSpeech/seed-tts-eval to run the evaluation.
 
-这个benchmark有啥用：测合成发音和目标发音的匹配度（WER），和音色相似度。测不了自然性、情感丰富性和音质，前2个要人工打分。同时测试集的音色也有局限性。分数仅供参考，如果需要准确的结论请你用自己的实际场景训练集去微调和测试集去测试。论文里的分数、业界的情报和媒体宣传都是浮云，请永远相信，只有你自己的测试结论才是最真实的。
+这个benchmark有啥用：测合成发音和目标发音的匹配度（WER），和音色相似度（SIM）。测不了自然性、情感丰富性和音质，前2个要人工打分。同时测试集的音色也有局限性。分数仅供参考，如果需要准确的结论请你用自己的实际场景训练集去微调和测试集去测试。论文里的分数、业界的情报和媒体宣传都是浮云，请永远相信，只有你自己的测试结论才是最真实的。
 
 What’s the purpose of this benchmark?
 
-It measures the pronunciation matching (WER) and timbre similarity between synthesized and target speech. It cannot evaluate naturalness, emotional richness, or audio quality—the first two require human scoring. Additionally, the timbre in the test set has limitations. The scores are for reference only. If you need accurate conclusions, fine-tune using your own training data and test it on your own evaluation set. The scores in the paper, industry insights, and media hype are all just noise—always trust your own test results as the only reliable truth.
+It measures the pronunciation matching (WER) and timbre similarity (SIM) between synthesized and target speech. It cannot evaluate naturalness, emotional richness, or audio quality—the first two require human scoring. Additionally, the timbre in the test set has limitations. The scores are for reference only. If you need accurate conclusions, fine-tune using your own training data and test it on your own evaluation set. The scores in the paper, industry insights, and media hype are all just noise—always trust your own test results as the only reliable truth.
 
 GT指标和"WER"这个英文都是从SeedTTS论文https://arxiv.org/pdf/2406.02430v1 的table10里抄的。
 
 The "GT" metric and the term "WER" are taken from Table 10 in the SeedTTS paper: https://arxiv.org/pdf/2406.02430v1.
 
-todolist：
+不同版本gpt-sovits合成的SeedTTS中文测试集结果放在百度网盘：
 
-1-结果打包发网盘
+The results of the SeedTTS Chinese testset synthesized by different versions of GPT-SoVITS have been uploaded to  BaiduNetdisk.
+
+https://pan.baidu.com/s/1Fd5xjVzVa2LhI-b-FSxo8w?pwd=yp6g 提取码: yp6g 
 
 
 # 3-技术变更点 (Technical Updates)
