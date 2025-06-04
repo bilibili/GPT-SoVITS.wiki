@@ -136,6 +136,10 @@ Text frontend expanded with 2 additional languages
 
 Timebre encoder discards the highest frequency band
 
+向后的版本都继承了这几个特性。
+
+All subsequent versions inherit these features.
+
 2、v3v4对比v1v2的技术变更 (v3v4 vs v1v2)
 
 （1）训练集增加至7k小时 (MOS分音质过滤、标点停顿校验)
@@ -182,4 +186,14 @@ The S1 architecture remains unchanged, with the parameters updated.
 
 3、v2Pro系列对比v1v2的技术变更 (v2Pro/v2ProPlus vs v2)
 
-对比v2，s2增加SV音色emb引导；输入模型的音色emb提升到1024通道；v2proplus增加decoder宽度。
+（1）s2增加SV音色emb引导；
+
+（1）S2 adds SV speaker embedding guidance.
+
+（2）输入模型的音色emb提升到1024通道；
+
+（2）The dimension of speaker embedding input to s2 model is increased to 1024 channels.
+
+（3）v2ProPlus增加s2的decoder宽度。
+
+（3）V2ProPlus increases the width of convolutional layers in S2 decoder.
