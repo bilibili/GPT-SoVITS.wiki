@@ -92,7 +92,7 @@ GT reflects the measurement accuracy of the benchmark. WER (Word Error Rate) is 
 
 Therefore, for users comparing benchmarks, a SIM score exceeding 0.75 can be automatically truncated to 0.75, and a WER lower than 0.013 can be truncated to 0.013. If someone claims that a model achieves a WER of 0.007–0.008 and is therefore more stable than a model with a WER of 0.013, they are misleading you. The same logic applies to similarity.
 
-为什么合成的语音的WER可能会低于GT的WER：这说明TTS模型的训练集包含了用于测量WER指标的ASR模型（中文是魔搭paraformer large，英文是whisper large）的相似训练集的比例。可能2个情况导致：
+为什么合成的语音的WER可能会低于GT的WER：这说明TTS模型的训练集包含了用于测量WER指标的ASR模型（中文是魔搭paraformer large，英文是whisper large）的相似训练集的比例较高。可能2个情况导致：
 
 Why might the WER of synthesized speech be lower than GT's WER? This indicates that the training dataset of the TTS model includes a proportion of data similar to the training set of the ASR model used for measuring WER (Paraformer Large for Chinese, Whisper Large for English). Two possible scenarios could lead to this:
 
