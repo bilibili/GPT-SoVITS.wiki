@@ -1,4 +1,4 @@
-# 1-v1v2v3v4情况对比 (v3v4 compared with v2v1)
+# 1-各版本特性简述 Comparative Summary of Version Features
 
 |       | 语种支持（可互相跨语种合成） | GPT训练集时长 | SoVITS训练集时长 | 推理速度 | 参数量 | 功能 |
 |-------|---------|---------|---------|---------|---------|---------|
@@ -17,13 +17,13 @@
 | v2Pro | ~v2 | ~v3v4 | ~v3v4 | ~v2 | 133M+77M | Significant enhancement in zero-shot similarity; improvements in emotional expression and fine-tuning performance. Slightly higher VRAM usage than v2, surpassing v4's performance, with v2's hardware cost and speed. |
 | v2ProPlus | ~v2 | ~v3v4 | ~v3v4 | ~v2 | 152M+77M | Significant enhancement in zero-shot similarity; improvements in emotional expression and fine-tuning performance. Slightly higher VRAM usage than v2Pro, surpassing v4's performance, with v2's hardware cost and speed. |
 
-## v2Pro/ProPlus比v2/v3/v4
+## v2Pro/v2ProPlus比v2/v3/v4
 
 （1）从benchmark跑分看，没有必要再用v3v4，因为v2Pro系列和v2硬件需求一样，但是zero shot相似度和v3v4同一水平线；
 
 （2）v1v2和v2Pro系列是同样的特性，v3v4是同样的特性。音质一般的训练集用v1v2v2Pro能得到不错的效果，但是用v3v4不行；v3v4的合成语气音色更偏向参考音频而非训练集整体。
 
-## v3v4比v2
+## v3v4比v2v1
 
 （1）音色相似度更像，需要更少训练集来逼近本人（不训练直接使用底模的模式下音色相似性提升更大）
 
@@ -120,7 +120,23 @@ The results of the SeedTTS Chinese testset synthesized by different versions of 
 https://pan.baidu.com/s/1Fd5xjVzVa2LhI-b-FSxo8w?pwd=yp6g 提取码: yp6g 
 
 
-# 3-技术变更点 (Technical Updates)
+# 3-v3v4/v2pro技术变更点 (Technical Updates)
+ 
+1、v2对比v1的技术变更 (v2 vs v1)
+
+（1）增加了一点训练集时长
+
+Slight increase in training dataset duration
+
+（2）文本前端新增2个语种
+
+Text frontend expanded with 2 additional languages
+
+（3）音色编码器抛弃最高频
+
+Timebre encoder discards the highest frequency band
+
+2、v3v4对比v1v2的技术变更 (v3v4 vs v1v2)
 
 （1）训练集增加至7k小时 (MOS分音质过滤、标点停顿校验)
 
@@ -163,3 +179,7 @@ To resolve this, V4 employs a custom-trained vocoder by the author, while conven
 （3）s1结构不变，更新了一版参数
 
 The S1 architecture remains unchanged, with the parameters updated.
+
+3、v2Pro系列对比v1v2的技术变更 (v2Pro/v2ProPlus vs v2)
+
+对比v2，s2增加SV音色emb引导；输入模型的音色emb提升到1024通道；v2proplus增加decoder宽度。
