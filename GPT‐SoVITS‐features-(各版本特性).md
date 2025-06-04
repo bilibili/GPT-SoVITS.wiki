@@ -98,11 +98,11 @@ Why might the WER of synthesized speech be lower than GT's WER? This indicates t
 
 （1）TTS合成出来情感、语调起伏特别平淡，比GT更平淡，那么ASR识别TTS合成出来的语音难度更低；
 
-(1) The synthesized speech from the TTS model has particularly flat emotion and intonation, even flatter than GT, making it easier for the ASR system to recognize.
+  The synthesized speech from the TTS model has particularly flat emotion and intonation, even flatter than GT, making it easier for the ASR system to recognize.
 
 （2）TTS模型训练集时长特别大，自然更容易命中ASR的相似训练子集
 
-(2) The TTS model's training dataset is exceptionally large, increasing the likelihood of overlapping with subsets similar to the ASR model's training data.
+  The TTS model's training dataset is exceptionally large, increasing the likelihood of overlapping with subsets similar to the ASR model's training data.
 
 但这样的WER指标升级（指在WER已经小于GT的情况下继续降低WER）对于衡量TTS的稳定性是否提升没有意义。
 
@@ -188,12 +188,12 @@ The S1 architecture remains unchanged, with the parameters updated.
 
 （1）s2增加SV音色emb引导；
 
-（1）S2 adds SV speaker embedding guidance.
+  S2 adds SV speaker embedding guidance.
 
 （2）输入模型的音色emb提升到1024通道；
 
-（2）The dimension of speaker embedding input to s2 model is increased to 1024 channels.
+  The dimension of speaker embedding input to s2 model is increased to 1024 channels.
 
 （3）v2ProPlus增加s2的decoder宽度。
 
-（3）V2ProPlus increases the width of convolutional layers in S2 decoder.
+  V2ProPlus increases the width of convolutional layers in S2 decoder.
