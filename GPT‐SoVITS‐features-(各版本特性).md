@@ -21,7 +21,11 @@
 
 （1）从benchmark跑分看，没有必要再用v3v4，因为v2Pro系列和v2硬件需求一样，但是zero shot相似度和v3v4同一水平线；
 
+Based on benchmark scores, there is no need to continue using v3/v4, as the v2Pro series has the same hardware requirements as v2 but achieves zero-shot similarity on par with v3/v4.
+
 （2）v1v2和v2Pro系列是同样的特性，v3v4是同样的特性。音质一般的训练集用v1v2v2Pro能得到不错的效果，但是用v3v4不行；v3v4的合成语气音色更偏向参考音频而非训练集整体。
+
+v1/v2 and the v2Pro series share the same characteristics, while v3/v4 have similar features. For training sets with average audio quality, v1/v2/v2Pro can deliver decent results, but v3/v4 cannot. Additionally, the synthesized tone and timebre of v3/v4 lean more toward the reference audio rather than the overall training set.
 
 ## v3v4比v2v1
 
