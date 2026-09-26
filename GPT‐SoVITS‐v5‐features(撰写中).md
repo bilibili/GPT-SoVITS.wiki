@@ -13,7 +13,7 @@
 | v1  | Chinese, Japanese, English | about 2k hours | about 2k hours | baseline   | 90M+77M | baseline   |
 | v2  | Chinese, Japanese, English, Korean, Cantonese | about 2.5k hours | vq encoder about 2k hours (frozen from v1)，5k hours in total | doubled | 90M+77M | Added speed control, reference-free mode, better mixed-language slices |
 | v3v4 | Chinese, Japanese, English, Korean, Cantonese | about 7k hours | vq encoder about 2k hours (frozen from v1)，7k hours in total | ~v2 | 330M+77M | Significant enhancement in zero-shot similarity; improvements in emotional expression and fine-tuning performance. |
-| v5 | Chinese, Japanese, English, Korean, Cantonese | about 7k hours | vq encoder about 2k hours (frozen from v1)，7k hours in total | ~v2 | 330M+77M | Built on v4, the SoVITS diffusion model is further trained through refined distillation using the same 5k-hour SoVITS dataset, significantly improving voice similarity; the updated vocoder greatly reduces high-frequency imaging and aliasing artifacts. |
+| v5 | Chinese, Japanese, English, Korean, Cantonese | about 7k hours | vq encoder about 2k hours (frozen from v1)，7k hours in total | about 4× faster than v2 | 330M+77M | Built on v4, the SoVITS diffusion model is further trained through refined distillation using the same 5k-hour SoVITS dataset, significantly improving voice similarity; the updated vocoder greatly reduces high-frequency imaging and aliasing artifacts. |
 
 # 2-v2vits路线/v5diffusion路线 如何选择（ing）
 
