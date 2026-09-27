@@ -154,9 +154,11 @@ https://pan.baidu.com/s/1Fd5xjVzVa2LhI-b-FSxo8w?pwd=yp6g 提取码: yp6g
 
 # 4-不同版本号的区别说明 (Differences Between Versions)
 
-（1）整合包版本：按照发布的时间顺序，推理向前兼容，训练会根据技术先进性删除部分已被上位平替的旧版本模型的支持。
+（1）整合包版本 (Integrated package versions)
 
- (1) Integrated package versions: In chronological order of release, inference is forward-compatible, while training support for some older models superseded by newer versions may be removed as the technology advances.
+按照发布的时间顺序，推理向前兼容，训练会根据技术先进性删除部分已被上位平替的旧版本模型的支持。
+
+In chronological order of release, inference is forward-compatible, while training support for some older models superseded by newer versions may be removed as the technology advances.
 
 时间顺序为：V1<V2<V3<V4<V2Pro(Plus)<V5
 
