@@ -79,6 +79,8 @@ The v5 SoVITS model provides the highest speaker similarity for Zero-Shot TTS wi
 | v2                 | 0.017 | 0.549 |
 | v3(8steps)         | 0.014 | 0.702 |
 | v4(8steps)         | 0.013 | 0.735 |
+| v2Pro              | 0.016 | 0.709 |
+| v2ProPlus          | 0.016 | 0.737 |
 | v5turbo(4steps)    | 0.016 | 0.782 |
 | v5turbo(8steps)    | 0.016 | 0.783 |
 | v5dev(32steps-cfg1.3) | 0.017 | 0.805 |
@@ -138,9 +140,9 @@ Why might the WER of synthesized speech be lower than GT's WER? This indicates t
 
 However, such "improvements" in WER (where WER is already lower than GT's) are meaningless for evaluating whether the stability of TTS has actually improved.
 
-事实上，参与SeedTTS评测的v3v4v5使用相同的GPT模型，该模型根本上影响代表合成稳定度的WER指标(SoVITS模型不影响)，但WER指标一样能从0.013~0.017不等，最低0.013就是和GT一致的水平。ASR识别错导致WER指标高我是无力吐槽的。
+事实上，参与SeedTTS评测的V2Pro/V2ProPlus/V3/V4/V5使用相同的GPT模型，该模型根本上影响代表合成稳定度的WER指标(SoVITS模型不影响)，但WER指标一样能从0.013~0.017不等，最低0.013就是和GT一致的水平。ASR识别错导致WER指标高我是无力吐槽的。
 
-In fact, v3, v4, and v5 use the same GPT model in the SeedTTS evaluation. This model is the primary determinant of WER, which reflects synthesis stability, while the SoVITS model has no impact on it. Even so, their WER scores range from 0.013 to 0.017, with the lowest score of 0.013 matching the ground-truth level. I honestly have no words for WER being inflated by ASR transcription errors.
+In fact, V2Pro, V2ProPlus, V3, V4, and V5 use the same GPT model in the SeedTTS evaluation. This model is the primary determinant of WER, which reflects synthesis stability, while the SoVITS model has no impact on it. Even so, their WER scores range from 0.013 to 0.017, with the lowest score of 0.013 matching the ground-truth level. I honestly have no words for WER being inflated by ASR transcription errors.
 
 为什么合成的语音的SIM可能会高于GT的SIM：SIM本身也不完全等同于音色相似度。同一个说话人前后说两句，人耳一听就是同一个人，但是模型能测量出这2句的微小差别，但是这个微小差别并不是说明哪一句更好。相同目标文本，合成出来的语音，对比说话人直接说出来，音色相似度确实有可能更接近说话人的真实prompt（SIM超过GT），但我认为意义不大。
 
